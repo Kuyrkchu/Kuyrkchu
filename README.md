@@ -54,6 +54,7 @@
 | Проект | Описание | Стек |
 |---|---|---|
 | [**GO//LAB**](https://golab.redstouns.shop/#home) | 🌐 Живой проект: интерактивный курс **Go и Linux** на русском — 93 урока, редактор кода с проверкой, 18 проектов и видеоуроки | Go · Linux · Web |
+| [**orbit-workos**](https://github.com/Kuyrkchu/orbit-workos) | 🤖 AI-агент для фриланс-заказов: мониторинг бирж, LLM-отклики, Telegram-бот, автоответы в чатах 24/7, панель WorkOS | Python · SQLite · Telegram API · LLM |
 | [**python-bot-parser-demo**](https://github.com/Kuyrkchu/python-bot-parser-demo) | 🤖 Примеры Python-кода: Telegram-бот на **aiogram**, парсеры (**aiohttp**, **Playwright**, **ParserKit**), калькулятор «под ключ», переводчик, SQLite-заявки | Python · aiogram · aiohttp · Playwright |
 | [**bevy-editor**](https://github.com/Kuyrkchu/bevy-editor) | Независимый desktop-редактор сцен и игровой рантайм | Rust · Bevy |
 | [**CaelumOS**](https://github.com/Kuyrkchu/CaelumOS) | Минимальный Debian-десктоп с Wayland-оболочкой | Rust · Wayland · Debian |
