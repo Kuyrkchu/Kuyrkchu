@@ -2,6 +2,9 @@
 
 <img src="assets/banner.svg" alt="Kuyrkchu — Daniil" width="100%" />
 
+<a href="https://golab.redstouns.shop/#home">
+  <img src="https://img.shields.io/badge/Live_Project-GO%2F%2FLAB-22c55e?style=for-the-badge&logo=go&logoColor=white" alt="GO//LAB" />
+</a>
 <a href="https://github.com/Kuyrkchu?tab=repositories">
   <img src="https://img.shields.io/badge/GitHub-Проекты-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
 </a>
