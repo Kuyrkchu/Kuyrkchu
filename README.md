@@ -53,6 +53,7 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
+| [**GO//LAB**](https://golab.redstouns.shop/#home) | 🌐 Живой проект: интерактивный курс **Go и Linux** на русском — 93 урока, редактор кода с проверкой, 18 проектов и видеоуроки | Go · Linux · Web |
 | [**bevy-editor**](https://github.com/Kuyrkchu/bevy-editor) | Независимый desktop-редактор сцен и игровой рантайм | Rust · Bevy |
 | [**CaelumOS**](https://github.com/Kuyrkchu/CaelumOS) | Минимальный Debian-десктоп с Wayland-оболочкой | Rust · Wayland · Debian |
 | [**bevy-blood**](https://github.com/Kuyrkchu/bevy-blood) | 2D/3D движок на Blood (LLVM 18), вдохновлён Bevy | C · LLVM · Blood |
@@ -89,6 +90,7 @@
 
 <div align="center">
 
+[![Telegram](https://img.shields.io/badge/Telegram-@Orbitlik-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Orbitlik)
 [![GitHub](https://img.shields.io/badge/GitHub-Kuyrkchu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kuyrkchu)
 
 </div>
