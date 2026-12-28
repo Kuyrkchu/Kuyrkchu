@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0b1327"/>
+      <stop offset="100%" stop-color="#0d1b2f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="60" x2="1020" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 70) rotate(35) scale(270 160)">
+      <stop stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 260) rotate(-30) scale(320 180)">
+      <stop stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" stroke="#7dd3fc" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- decorative brackets -->
+  <text x="72" y="105" fill="#38bdf8" fill-opacity="0.28" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="96" font-weight="700">&lt;/&gt;</text>
+
+  <!-- terminal pill -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="52" width="270" height="38" rx="19" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="94" cy="71" r="5" fill="#22d3ee"/>
+    <text x="110" y="77" fill="#93c5fd" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="14">hello, world · developer</text>
+  </g>
+
+  <!-- name -->
+  <text x="70" y="188" fill="url(#accent)" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="1">KUYRKCHU</text>
+  <text x="74" y="238" fill="#e2e8f0" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="0.5">Daniil  ·  Python • Rust • Java • C</text>
+  <text x="74" y="276" fill="#94a3b8" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="18">Game Dev  ·  Bevy  ·  Wayland / Linux  ·  AI &amp; Automation</text>
+
+  <!-- right side code card -->
+  <g filter="url(#shadow)">
+    <rect x="860" y="70" width="270" height="180" rx="16" fill="#0b1224" fill-opacity="0.92" stroke="#334155"/>
+    <circle cx="886" cy="94" r="5" fill="#f87171"/>
+    <circle cx="904" cy="94" r="5" fill="#fbbf24"/>
+    <circle cx="922" cy="94" r="5" fill="#34d399"/>
+    <text x="884" y="134" fill="#7dd3fc" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="14">fn main() {</text>
+    <text x="900" y="160" fill="#c4b5fd" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="14">let idea = build();</text>
+    <text x="900" y="186" fill="#86efac" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="14">ship(idea);</text>
+    <text x="884" y="212" fill="#7dd3fc" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="14">}</text>
+    <text x="884" y="236" fill="#64748b" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="12">// keep shipping</text>
+  </g>
+
+  <!-- footer line -->
+  <text x="72" y="302" fill="#475569" font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="12">github.com/Kuyrkchu</text>
+</svg>
